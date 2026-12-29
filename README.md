@@ -11,6 +11,7 @@ Todas as skills só rodam quando chamadas explicitamente pelo comando.
 | `refactor-senior` | `/refactor-senior` | Refatoração de código nível sênior: mapeia o código em blocos, diagnostica code smells por severidade e aplica refatorações seguras **sem mudar o comportamento**. |
 | `debug` | `/debug` | Debug metódico: reproduz o bug, levanta hipóteses, acha a causa raiz e só então corrige. |
 | `docs` | `/docs` | Gera e atualiza documentação a partir do código real: README, JSDoc/TSDoc, docstrings Python e endpoints de API. |
+| `design-senior` | `/design-senior` | Design de interface nível sênior: cria, redesenha e revisa telas com direção visual própria, **sem cara de IA**. |
 
 ## Passo a passo de instalação
 
@@ -48,6 +49,7 @@ Instale só os que quiser:
 /plugin install refactor-senior@gl-skills
 /plugin install debug@gl-skills
 /plugin install docs@gl-skills
+/plugin install design-senior@gl-skills
 ```
 
 Se o Claude Code pedir, escolha o escopo da instalação (só para você ou para o projeto) e confirme.
@@ -67,6 +69,8 @@ Digite `/plugin` e veja se os plugins aparecem na lista de instalados.
 /debug TypeError: Cannot read properties of undefined (reading 'id') em src/api/user.ts
 /docs readme
 /docs src/utils
+/design-senior landing page para uma oficina de bicicletas
+/design-senior revise src/pages/Dashboard.tsx
 ```
 
 Também funciona colando um trecho de código logo depois do comando.
@@ -80,6 +84,7 @@ Para buscar a versão mais recente:
 /plugin update refactor-senior@gl-skills
 /plugin update debug@gl-skills
 /plugin update docs@gl-skills
+/plugin update design-senior@gl-skills
 ```
 
 > Os comandos também funcionam direto no terminal, fora do Claude Code: troque `/plugin` por `claude plugin` (ex.: `claude plugin install debug@gl-skills`).
@@ -90,5 +95,6 @@ Para buscar a versão mais recente:
 /plugin uninstall refactor-senior@gl-skills
 /plugin uninstall debug@gl-skills
 /plugin uninstall docs@gl-skills
+/plugin uninstall design-senior@gl-skills
 /plugin marketplace remove gl-skills
 ```

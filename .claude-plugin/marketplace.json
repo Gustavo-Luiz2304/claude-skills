@@ -18,6 +18,11 @@
       "name": "docs",
       "source": "./docs",
       "description": "Gera e atualiza documentação a partir do código real: README, JSDoc/docstrings e endpoints."
+    },
+    {
+      "name": "design-senior",
+      "source": "./design-senior",
+      "description": "Design de interface nível sênior: cria e revisa telas com direção visual própria, sem cara de IA."
     }
   ]
 }
